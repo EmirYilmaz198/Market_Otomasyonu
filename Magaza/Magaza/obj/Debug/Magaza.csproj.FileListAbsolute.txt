@@ -1,0 +1,9 @@
+C:\Users\emiry\OneDrive\Masaüstü\Mskü\Nesne\Magaza\Magaza\obj\Debug\Magaza.csproj.AssemblyReference.cache
+C:\Users\emiry\OneDrive\Masaüstü\Mskü\Nesne\Magaza\Magaza\obj\Debug\Magaza.Properties.Resources.resources
+C:\Users\emiry\OneDrive\Masaüstü\Mskü\Nesne\Magaza\Magaza\obj\Debug\Magaza.csproj.GenerateResource.cache
+C:\Users\emiry\OneDrive\Masaüstü\Mskü\Nesne\Magaza\Magaza\obj\Debug\Magaza.csproj.CoreCompileInputs.cache
+C:\Users\emiry\OneDrive\Masaüstü\Mskü\Nesne\Magaza\Magaza\bin\Debug\Magaza.exe.config
+C:\Users\emiry\OneDrive\Masaüstü\Mskü\Nesne\Magaza\Magaza\bin\Debug\Magaza.exe
+C:\Users\emiry\OneDrive\Masaüstü\Mskü\Nesne\Magaza\Magaza\bin\Debug\Magaza.pdb
+C:\Users\emiry\OneDrive\Masaüstü\Mskü\Nesne\Magaza\Magaza\obj\Debug\Magaza.exe
+C:\Users\emiry\OneDrive\Masaüstü\Mskü\Nesne\Magaza\Magaza\obj\Debug\Magaza.pdb
